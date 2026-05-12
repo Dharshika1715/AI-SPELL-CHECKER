@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>
+    AI Smart Spell & Grammar Checker
+  </title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+  rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet"
+  href="style.css">
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+
+    <div class="logo">
+
+      <i class="fa-solid fa-spell-check"></i>
+
+      AI Spell Checker
+
+    </div>
+
+    <div class="nav-buttons">
+
+      <button id="themeBtn">
+
+        🌙 Theme
+
+      </button>
+
+      <button id="voiceBtn">
+
+        🎤 Voice
+
+      </button>
+
+      <button id="pdfBtn">
+
+        📄 Export PDF
+
+      </button>
+
+    </div>
+
+  </nav>
+
+  <!-- Main -->
+  <div class="container">
+
+    <!-- Hero -->
+    <div class="hero">
+
+      <h1>
+
+        AI Powered <br>
+
+        Smart Spell & Grammar Checker
+
+      </h1>
+
+      <p>
+
+        Detect spelling mistakes,
+        grammar errors and improve
+        writing instantly using AI concepts.
+
+      </p>
+
+    </div>
+
+    <!-- Controls -->
+    <div class="top-controls">
+
+      <div class="upload-section">
+
+        <label for="fileInput"
+        class="upload-label">
+
+          <i class="fa-solid fa-upload"></i>
+
+          Upload File
+
+        </label>
+
+        <input type="file"
+        id="fileInput">
+
+      </div>
+
+      <div class="tone-section">
+
+        <label>
+
+          Writing Tone
+
+        </label>
+
+        <select id="toneSelect">
+
+          <option value="neutral">
+            Neutral
+          </option>
+
+          <option value="professional">
+            Professional
+          </option>
+
+          <option value="creative">
+            Creative
+          </option>
+
+          <option value="friendly">
+            Friendly
+          </option>
+
+        </select>
+
+      </div>
+
+    </div>
+
+    <!-- Editor -->
+    <div id="editor"
+    class="editor"
+    contenteditable="true"
+    spellcheck="false">
+
+    </div>
+
+    <!-- Suggestions -->
+    <div id="suggestions"
+    class="suggestion-box">
+
+      <div class="card">
+
+        <h2>
+
+          <i class="fa-solid fa-lightbulb"></i>
+
+          AI Suggestions
+
+        </h2>
+
+        <p>
+
+          Start typing to detect spelling
+          and grammar mistakes.
+
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+
+      <div class="stat-card">
+
+        <i class="fa-solid fa-file-word stat-icon"></i>
+
+        <h2>Total Words</h2>
+
+        <p id="wordCount">0</p>
+
+      </div>
+
+      <div class="stat-card">
+
+        <i class="fa-solid fa-triangle-exclamation stat-icon"></i>
+
+        <h2>Spelling Errors</h2>
+
+        <p id="errorCount">0</p>
+
+      </div>
+
+      <div class="stat-card">
+
+        <i class="fa-solid fa-language stat-icon"></i>
+
+        <h2>Grammar Errors</h2>
+
+        <p id="grammarCount">0</p>
+
+      </div>
+
+      <div class="stat-card">
+
+        <i class="fa-solid fa-clock stat-icon"></i>
+
+        <h2>Read Time</h2>
+
+        <p id="readTime">0 min</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+
+    © 2026 AI Smart Spell & Grammar Checker
+
+  </footer>
+
+  <!-- jsPDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+  <!-- JS -->
+  <script src="dictionary.js"></script>
+  <script src="trie.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
